@@ -123,12 +123,16 @@ Focus on **enhancing the mobile app experience**, as it has a greater influence 
   
   ✅ Completed
   The model performs well with clear insights and high accuracy.
+  
   🚀 Next Steps:
   
   Experiment with Polynomial Regression and Random Forests for comparison.
   Deploy as a Streamlit dashboard for interactive predictions.
   Combine with customer segmentation for deeper personalization.
+  
   🙌 Credits and Acknowledgements
+  
   Dataset: E-Commerce Customers dataset (Kaggle).
+  
   Author: Prince PaaKwesi Prah
 
